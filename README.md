@@ -16,6 +16,7 @@ I've been building and running production software since 2014: Java services for
 - 🧠 [**LessMemory**](https://github.com/Fabrimat/LessMemory) - local-first Markdown memory for AI agents over MCP: hybrid full-text and vector search in ~10 MB of RAM · Rust, SQLite
 - 🏢 [**LessCubicles**](https://github.com/Fabrimat/lesscubicles) - virtual office where coding agents (Claude Code, Codex, ...) and people share rooms over MCP, hosted or self-hosted · TypeScript, React, SQLite
 - 🔍 [**ctxtruth**](https://github.com/Fabrimat/ctxtruth) - catches drift between your code and the docs AI coding agents read (AGENTS.md, CLAUDE.md, README, docs/), with a GitHub Action for pull requests · TypeScript · v0.x
+- 🐙 [**My Claude Skills**](https://github.com/Fabrimat/My-Claude-Skills) - Claude Code skills for multi-agent orchestration (OCTOPUS, MAESTRO, ENSEMBLE): a planning head splits the work into briefs for parallel builder agents, each gated by an independent reviewer
 
 ### Minecraft tooling
 
@@ -60,7 +61,7 @@ I've been building and running production software since 2014: Java services for
 
 ## 🏆 Highlights
 
-- 🥇 **Hack the Rails 2026** - won the European Sleeper night-train challenge (Brussels, 21 Nov 2026)
+- 🥇 **Hack the Rails 2026** - won the European Sleeper night-train challenge (Brussels, 21-22 Nov 2026)
 - 🏁 **Tectonic Hackathon 2026** - finalist at Belgium's largest hackathon (Ghent, 20 Oct 2026) · [project](https://github.com/Fabrimat/Tectonic-Finals-Hackaton)
 - 🛰️ **Zero Robotics** - finalist, programmed satellites on the ISS
 - 🛡️ Ran public game servers under near-continuous exploit and attack attempts for 7 years, and kept them up
