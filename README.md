@@ -8,8 +8,28 @@ I've been building and running production software since 2014: Java services for
 
 ## 🤖 What I'm building
 
+### AI agents & MCP tooling
+
 - 📚 [**UnStudy**](https://github.com/Fabrimat/UnStudy) - turns study PDFs into fact-checked summaries: LLM draft, a second LLM verification pass, then deterministic checks that every quote exists verbatim in the source · NestJS, Python, Postgres · live in private beta
-- 🔌 **MCP tooling for the SDLC** - an MCP gateway that connects LLM agents to our tools and build pipelines, plus agent workflows that take over parts of development and testing at Shapescape (60% faster production, 40% fewer post-release bugs)
+- 🎙️ [**Tulsa**](https://github.com/Fabrimat/Tulsa) - self-hosted meeting intelligence for [Orca](https://github.com/stablyai/orca): transcripts and reports (summary, decisions, action items) after a meeting, a live copilot during it, per-meeting privacy switches, and nothing reaches agents until you approve it · TypeScript
+- 🔌 [**CentralMCP**](https://github.com/Fabrimat/CentralMCP) - lightweight self-hosted MCP gateway: aggregates remote MCP servers behind per-namespace endpoints with explicit upstream auth (static or OAuth), one binary under 50 MB of RAM · Go, SQLite · early development
+- 🧠 [**LessMemory**](https://github.com/Fabrimat/LessMemory) - local-first Markdown memory for AI agents over MCP: hybrid full-text and vector search in ~10 MB of RAM · Rust, SQLite
+- 🏢 [**LessCubicles**](https://github.com/Fabrimat/lesscubicles) - virtual office where coding agents (Claude Code, Codex, ...) and people share rooms over MCP, hosted or self-hosted · TypeScript, React, SQLite
+- 🔍 [**ctxtruth**](https://github.com/Fabrimat/ctxtruth) - catches drift between your code and the docs AI coding agents read (AGENTS.md, CLAUDE.md, README, docs/), with a GitHub Action for pull requests · TypeScript · v0.x
+
+### Minecraft tooling
+
+- 🔦 [**Beacon**](https://github.com/Fabrimat/Beacon) - open-source toolchain for Minecraft Bedrock and Education add-ons: validation, packaging and performance checks for behavior and resource packs · Rust · pre-alpha
+- 🖼️ [**MC Painting Maker**](https://github.com/Fabrimat/MC-Painting-Maker) - browser tool that turns images into Bedrock custom paintings and exports them as a `.mcaddon`, Education Edition included · TypeScript · [try it](https://mc-paintings.larosa.work/)
+
+### Side experiments
+
+- 🎓 [**AI-Guide**](https://github.com/Fabrimat/AI-Guide) - Italian/English site that teaches how to use AI, from the basics to advanced topics, with an optional local AI assistant that runs entirely in the browser · Astro, Starlight, Transformers.js
+- 📡 [**Home-CSI**](https://github.com/Fabrimat/Home-CSI) - Wi-Fi CSI people counting: ESP32 boards around the house estimate how many people are home · TypeScript, ESP32 · not yet validated on the new hardware
+
+### At Shapescape & on my own servers
+
+- ⚙️ **Agent workflows for the SDLC** - LLM agents connected to our tools and build pipelines over MCP, taking over parts of development and testing at Shapescape (60% faster production, 40% fewer post-release bugs)
 - 🔒 **Security & performance analysis** - periodic security assessments of internal infrastructure, automated performance tests on low-end hardware, AI-driven triage of the findings
 - 🏠 **Self-hosted agent playground** - multi-node stack on Hetzner (CapRover, n8n, TimescaleDB, Tailscale) where I prototype agent services
 
@@ -28,6 +48,8 @@ I've been building and running production software since 2014: Java services for
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/-TimescaleDB-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -38,7 +60,8 @@ I've been building and running production software since 2014: Java services for
 
 ## 🏆 Highlights
 
-- 🥇 **Tectonic Hackathon 2026** - qualified for the final of Belgium's largest hackathon (Ghent, 20 Oct 2026)
+- 🥇 **Hack the Rails 2026** - won the European Sleeper night-train challenge (Brussels, 21 Nov 2026)
+- 🏁 **Tectonic Hackathon 2026** - finalist at Belgium's largest hackathon (Ghent, 20 Oct 2026) · [project](https://github.com/Fabrimat/Tectonic-Finals-Hackaton)
 - 🛰️ **Zero Robotics** - finalist, programmed satellites on the ISS
 - 🛡️ Ran public game servers under near-continuous exploit and attack attempts for 7 years, and kept them up
 
