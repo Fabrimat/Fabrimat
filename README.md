@@ -1,48 +1,43 @@
-# Hi there, I'm Fabrizio La Rosa 👋
+# Hi, I'm Fabrizio 👋
 
-**Software Engineer · AI agents & developer tooling** | Education Development Lead @ [Shapescape](https://shapescape.com/)
+I like taking things apart to see how they work, then building small tools to make them work better. These days that mostly means **AI agents**, **MCP servers** and **Minecraft tooling**, with the odd ESP32 experiment on the side.
 
-I've been building and running production software since 2014: Java services for large multiplayer platforms, Node.js backends and the Linux infrastructure under them. Today I build LLM agents and MCP tooling that automate parts of development and testing, mostly in Python and TypeScript.
+I've been writing code and running servers since 2014, a lot of it for public game servers that someone was always trying to break. By day I'm Education Development Lead at [Shapescape](https://shapescape.com/), where we build educational Minecraft experiences and I get to put LLM agents to work on our development and testing.
 
 ---
 
-## 🤖 What I'm building
+## 🧪 What I'm tinkering with
 
-### AI agents & MCP tooling
+### Agents & MCP
 
-- 📚 [**UnStudy**](https://github.com/Fabrimat/UnStudy) - turns study PDFs into fact-checked summaries: LLM draft, a second LLM verification pass, then deterministic checks that every quote exists verbatim in the source · NestJS, Python, Postgres · live in private beta
-- 🎙️ [**Tulsa**](https://github.com/Fabrimat/Tulsa) - self-hosted meeting intelligence for [Orca](https://github.com/stablyai/orca): transcripts and reports (summary, decisions, action items) after a meeting, a live copilot during it, per-meeting privacy switches, and nothing reaches agents until you approve it · TypeScript
-- 🔌 [**CentralMCP**](https://github.com/Fabrimat/CentralMCP) - lightweight self-hosted MCP gateway: aggregates remote MCP servers behind per-namespace endpoints with explicit upstream auth (static or OAuth), one binary under 50 MB of RAM · Go, SQLite · early development
-- 🧠 [**LessMemory**](https://github.com/Fabrimat/LessMemory) - local-first Markdown memory for AI agents over MCP: hybrid full-text and vector search in ~10 MB of RAM · Rust, SQLite
-- 🏢 [**LessCubicles**](https://github.com/Fabrimat/lesscubicles) - virtual office where coding agents (Claude Code, Codex, ...) and people share rooms over MCP, hosted or self-hosted · TypeScript, React, SQLite
-- 🔍 [**ctxtruth**](https://github.com/Fabrimat/ctxtruth) - catches drift between your code and the docs AI coding agents read (AGENTS.md, CLAUDE.md, README, docs/), with a GitHub Action for pull requests · TypeScript · v0.x
-- 🐙 [**My Claude Skills**](https://github.com/Fabrimat/My-Claude-Skills) - Claude Code skills for multi-agent orchestration (OCTOPUS, MAESTRO, ENSEMBLE): a planning head splits the work into briefs for parallel builder agents, each gated by an independent reviewer
+- 🎙️ [**Tulsa**](https://github.com/Fabrimat/Tulsa) - my meeting sidekick for [Orca](https://github.com/stablyai/orca): transcripts and reports after a call, live hints during it, and nothing reaches an agent until I say so · TypeScript
+- 🔌 [**CentralMCP**](https://github.com/Fabrimat/CentralMCP) - one tiny self-hosted gateway in front of all my remote MCP servers, auth handled, under 50 MB of RAM · Go
+- 🧠 [**LessMemory**](https://github.com/Fabrimat/LessMemory) - long-term memory for agents that is just a folder of Markdown files, with full-text and vector search in ~10 MB of RAM · Rust
+- 🏢 [**LessCubicles**](https://github.com/Fabrimat/lesscubicles) - a virtual office where coding agents (Claude Code, Codex, ...) and humans hang out in the same room over MCP · TypeScript
+- 🔍 [**ctxtruth**](https://github.com/Fabrimat/ctxtruth) - catches the moment your AGENTS.md or CLAUDE.md stops telling the truth about your code · TypeScript
+- 🐙 [**My Claude Skills**](https://github.com/Fabrimat/My-Claude-Skills) - my Claude Code skills for running a small team of agents: one plans, several build in parallel, an independent one reviews
+- 📚 [**UnStudy**](https://github.com/Fabrimat/UnStudy) - turns study PDFs into summaries you can trust: an LLM drafts, a second one fact-checks, then plain code checks that every quote really is in the source · NestJS, Python · private beta
 
-### Minecraft tooling
+### Minecraft
 
-- 🔦 [**Beacon**](https://github.com/Fabrimat/Beacon) - open-source toolchain for Minecraft Bedrock and Education add-ons: validation, packaging and performance checks for behavior and resource packs · Rust · pre-alpha
-- 🖼️ [**MC Painting Maker**](https://github.com/Fabrimat/MC-Painting-Maker) - browser tool that turns images into Bedrock custom paintings and exports them as a `.mcaddon`, Education Edition included · TypeScript · [try it](https://mc-paintings.larosa.work/)
+- 🔦 [**Beacon**](https://github.com/Fabrimat/Beacon) - an open-source Rust toolchain for Bedrock and Education add-ons: validate, package and performance-check your packs · pre-alpha
+- 🖼️ [**MC Painting Maker**](https://github.com/Fabrimat/MC-Painting-Maker) - drop in your images, get Bedrock custom paintings as a `.mcaddon` · [try it in the browser](https://mc-paintings.larosa.work/)
 
-### Side experiments
+### Just for fun
 
-- 🎓 [**AI-Guide**](https://github.com/Fabrimat/AI-Guide) - Italian/English site that teaches how to use AI, from the basics to advanced topics, with an optional local AI assistant that runs entirely in the browser · Astro, Starlight, Transformers.js
-- 📡 [**Home-CSI**](https://github.com/Fabrimat/Home-CSI) - Wi-Fi CSI people counting: ESP32 boards around the house estimate how many people are home · TypeScript, ESP32 · not yet validated on the new hardware
+- 📡 [**Home-CSI**](https://github.com/Fabrimat/Home-CSI) - can a few ESP32 boards tell how many people are home just from Wi-Fi signals? Work in progress
+- 🎓 [**AI-Guide**](https://github.com/Fabrimat/AI-Guide) - a free Italian/English guide to using AI, with an optional assistant that runs entirely in your browser
+- 🏠 **Homelab** - a few Hetzner nodes (CapRover, n8n, TimescaleDB, Tailscale) where agent ideas get tried before they are ready
 
-### At Shapescape & on my own servers
+## 🛠️ Open source I've helped with
 
-- ⚙️ **Agent workflows for the SDLC** - LLM agents connected to our tools and build pipelines over MCP, taking over parts of development and testing at Shapescape (60% faster production, 40% fewer post-release bugs)
-- 🔒 **Security & performance analysis** - periodic security assessments of internal infrastructure, automated performance tests on low-end hardware, AI-driven triage of the findings
-- 🏠 **Self-hosted agent playground** - multi-node stack on Hetzner (CapRover, n8n, TimescaleDB, Tailscale) where I prototype agent services
-
-## 🛠️ Open source
-
+- [Bedrock-OSS/regolith](https://github.com/Bedrock-OSS/regolith) - the Bedrock add-on compiler pipeline (Go)
+- [HiveGamesOSS/Chunker](https://github.com/HiveGamesOSS/Chunker) - converts worlds between Minecraft Java and Bedrock (Java)
 - [ShapescapeMC/Educator-Tools](https://github.com/ShapescapeMC/Educator-Tools) - tools for educators running multiplayer sessions (TypeScript)
 - [ShapescapeMC/StorageAPI](https://github.com/ShapescapeMC/StorageAPI) · [ShapescapeMC/SpaceAPI](https://github.com/ShapescapeMC/SpaceAPI) - storage and geometry libraries for Bedrock scripting (TypeScript)
-- [Bedrock-OSS/regolith](https://github.com/Bedrock-OSS/regolith) - contributor to the Bedrock add-on compiler pipeline (Go)
-- [HiveGamesOSS/Chunker](https://github.com/HiveGamesOSS/Chunker) - world converter between Minecraft Java and Bedrock (Java)
-- [MinecraftToJMX](https://github.com/Fabrimat/MinecraftToJMX) - expose Minecraft server metrics to JMX for monitoring (Java)
+- [MinecraftToJMX](https://github.com/Fabrimat/MinecraftToJMX) - Minecraft server metrics in JMX, from my game server days (Java)
 
-## 💻 Tech Stack
+## 🧰 Toolbox
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -59,33 +54,23 @@ I've been building and running production software since 2014: Java services for
 ![MCP](https://img.shields.io/badge/-Model_Context_Protocol-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/-Minecraft_Dev-62B47A?style=flat-square&logo=minecraft&logoColor=white)
 
-## 🏆 Highlights
+## 🏆 Fun moments
 
-- 🥇 **Hack the Rails 2026** - won the European Sleeper night-train challenge (Brussels, 21-22 Nov 2026)
-- 🏁 **Tectonic Hackathon 2026** - finalist at Belgium's largest hackathon (Ghent, 20 Oct 2026) · [project](https://github.com/Fabrimat/Tectonic-Finals-Hackaton)
-- 🛰️ **Zero Robotics** - finalist, programmed satellites on the ISS
-- 🛡️ Ran public game servers under near-continuous exploit and attack attempts for 7 years, and kept them up
+- 🥇 Won the European Sleeper night-train challenge at **Hack the Rails 2026** (Brussels, Nov 2026)
+- 🏁 Made it to the final of the **Tectonic Hackathon 2026**, Belgium's largest hackathon (Ghent, Oct 2026) · [project](https://github.com/Fabrimat/Tectonic-Finals-Hackaton)
+- 🛰️ Programmed satellites on the ISS as a **Zero Robotics** finalist
+- 🛡️ Kept public game servers up for 7 years while people kept trying to exploit and attack them
 
-## 🎯 Interests
+## 🌍 About me
 
-- 🔐 **Security** - secure code, AI-assisted code analysis, hardening the things I run
-- 🎮 **Minecraft Development** - educational experiences and marketplace content
-- 🍕 **Pizza** - fueling creativity one slice at a time
+- 📍 Living in Gent, Belgium 🇧🇪
+- 🗣️ Italian 🇮🇹, English 🇬🇧, and Dutch 🇳🇱 in progress
+- 🔐 Security nerd: secure code, AI-assisted code analysis, hardening whatever I run
+- 🎓 Studied Computer Science ([Università Pegaso](https://www.unipegaso.it/)) and Digital Marketing & Business Transformation ([Rome Business School](https://romebusinessschool.com/))
+- 😄 He/Him · 🏳️‍🌈 Inclusive & collaborative mindset
+- 🍕 Powered by pizza
 
-## 🎓 Education & Work
-
-- 🎓 BSc in **Computer Science**, [Università Pegaso](https://www.unipegaso.it/)
-- 🎓 Master in **Digital Marketing & Business Transformation**, [Rome Business School](https://romebusinessschool.com/)
-- 💼 **Education Development Lead** at [Shapescape](https://shapescape.com/) - owning the engineering backlog and technical direction
-
-## 🌍 About Me
-
-- 📍 Gent, Belgium 🇧🇪
-- 🗣️ Languages: Italian 🇮🇹 | English 🇬🇧 | Dutch 🇳🇱 (learning)
-- 😄 Pronouns: He/Him
-- 🏳️‍🌈 Inclusive & collaborative mindset
-
-## 📫 Let's Connect
+## 📫 Say hi
 
 [![Website](https://img.shields.io/badge/-larosa.work-000000?style=flat-square&logo=google-chrome&logoColor=white)](https://larosa.work)
 [![LinkedIn](https://img.shields.io/badge/-Fabrizio_La_Rosa-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabriziolarosa/)
