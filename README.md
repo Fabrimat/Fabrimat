@@ -2,7 +2,7 @@
 
 I like taking things apart to see how they work, then building small tools to make them work better. These days that mostly means **AI agents**, **MCP servers** and **Minecraft tooling**, with the odd ESP32 experiment on the side.
 
-I've been writing code and running servers since 2014, a lot of it for public game servers that someone was always trying to break. By day I'm Education Development Lead at [Shapescape](https://shapescape.com/), where we build educational Minecraft experiences and I get to put LLM agents to work on our development and testing.
+I've been writing code and running servers since 2014, a lot of it for public game servers that someone was always trying to break. Previously I was Education Development Lead at [Shapescape](https://shapescape.com/), where we built educational Minecraft experiences and I got to put LLM agents to work on our development and testing. Now I'm building my own projects independently.
 
 ---
 
