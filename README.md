@@ -25,6 +25,7 @@ I've been writing code and running servers since 2014, a lot of it for public ga
 
 ### Just for fun
 
+- 🕳️ [**Downtown Abyss**](https://github.com/Fabrimat/downtown-abyss) - a 3D browser game for phones where you are a hungry hole under an endless city, and it plays offline too · TypeScript · [play it](https://fabrimat.github.io/downtown-abyss/)
 - 📡 [**Home-CSI**](https://github.com/Fabrimat/Home-CSI) - can a few ESP32 boards tell how many people are home just from Wi-Fi signals? Work in progress
 - 🎓 [**AI-Guide**](https://github.com/Fabrimat/AI-Guide) - a free Italian/English guide to using AI, with an optional assistant that runs entirely in your browser
 - 🏠 **Homelab** - a few Hetzner nodes (CapRover, n8n, TimescaleDB, Tailscale) where agent ideas get tried before they are ready
